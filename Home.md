@@ -1,1 +1,3 @@
-Welcome to the Thio-Universal-Agent wiki!
+# Articles:
+
+## [Planned Features](https://github.com/ThioJoe/Thio-Universal-Agent/wiki/Planned-Features)
