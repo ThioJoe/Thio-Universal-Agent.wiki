@@ -1,4 +1,4 @@
-Thio's Universal Agent supports running fully local AI models, including **ONNX Runtime GenAI** models. It supports loading these models directly, no other apps required at all.
+Thio's Universal Agent supports running fully local AI models, including **ONNX Runtime GenAI** models. It supports loading Onnx models directly, no other apps required at all.
 
 Onnx models are structured slightly differently than what you might be used to (like a single `.gguf` file), so this guide will show you how to find and use them.
 
