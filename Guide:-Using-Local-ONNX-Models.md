@@ -72,5 +72,3 @@ Configure the settings:
     * `CUDA`: If this is available, select this if you have an NVIDIA GPU and the CUDA Toolkit installed.
     *   `CPU`: A compatible fallback, but slow for processing vision/screenshots.
 
-4. Click **Save to browser**.
-
