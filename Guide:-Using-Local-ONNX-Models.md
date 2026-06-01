@@ -33,7 +33,7 @@ Many popular models are pre-converted and optimized specifically for ONNX Runtim
     * [microsoft/Phi-4-multimodal-instruct-onnx](https://huggingface.co/microsoft/Phi-4-multimodal-instruct-onnx)
 3. If there's multiple folders named like `cpu` and `gpu`, go into the one appropriate to your situation, like whether you have a dedicated GPU or not.
     - Note: If there's a nested folder inside, keep going until you get to the one containing the `genai_config.json` and `.onnx` files and others.
-4. Download the **entire folder contents** (or git clone the repository) into a folder on your machine.
+4. Download the **entire folder contents** into a folder on your machine.
     - You don't need to download the entire repository, just the single folder with model files (The folder with `genai_config.json`)
 
 ### 🧐 Tip: Use this bookmarklet to automatically download all files on the current Hugging Face folder page
