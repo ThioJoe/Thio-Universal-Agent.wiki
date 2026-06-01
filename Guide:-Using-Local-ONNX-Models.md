@@ -36,7 +36,9 @@ Many popular models are pre-converted and optimized specifically for ONNX Runtim
 4. Download the **entire folder contents** (or git clone the repository) into a folder on your machine.
     - You don't need to download the entire repository, just the single folder with model files (The folder with `genai_config.json`)
 
-#### Tip: Use this bookmarklet to automatically initiate download of all the files on the current folder page. Just create a bookmark with the following code instead of a URL.
+### Tip: Use this bookmarklet to automatically download all files on the current Hugging Face folder page
+
+Create a bookmark with the following code string instead of a URL. When you click it, it will be as if you clicked each of the file download buttons.
 
 ```js
 javascript:(function(){const links=document.querySelectorAll('a[href*="?download=true"]%27);if(links.length===0){alert(%27No downloadable files found. Make sure you are on the "Files and versions" tab and scrolled down.%27);return;}if(confirm(%27Will download %27+links.length+%27 files. Proceed?%27)){links.forEach(link=>link.click());}})();
