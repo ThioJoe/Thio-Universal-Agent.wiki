@@ -2,7 +2,7 @@
 
 Thio's Universal Agent supports running fully local AI models, including **ONNX Runtime GenAI** models. It supports loading these models directly, no other apps required at all.
 
-Onnx models are structured slightly differently than what you might be used to (like a single `.gguf` file), so this guy will show you how to find and use them.
+Onnx models are structured slightly differently than what you might be used to (like a single `.gguf` file), so this guide will show you how to find and use them.
 
 ### Key Point: ONNX GenAI Models Come in a Folder, Not a File
 
@@ -15,7 +15,7 @@ Onnx models are structured slightly differently than what you might be used to (
 
 ### Vision-Language Models (VLM) Only
 
-Because the agent relies strictly on visual perception to operate, **pure text-only ONNX models (such as standard Phi-3-mini or Llama-3) will not work.** You must use a multimodal **vision-language model (VLM)**. These typically have `-Vision-` or `VL` in the name, but might also be mentioned on the "model card" (basically the readme page of the model)
+Because the agent relies strictly on visual perception to operate, **pure text-only ONNX models (such as standard Phi-3-mini or Llama-3) will not work.** You must use a multimodal **vision-language model (VLM)**. These typically have `-Vision-` or `VL` in the name, but might also be mentioned on the "model card" (basically the readme page of the model).
 
 Example Vision Model Families:
 
@@ -62,14 +62,15 @@ javascript:(function(){const links=document.querySelectorAll('a[href*="?download
 
 Once your model folder is ready, configure it in Thio's Universal Agent web UI:
 
-1. Navigate to the **Config** menu.
-2. Under **Provider Settings**, select **Local ONNX**.
-3. Configure the settings:
-  * **Model Folder Path:** Enter the absolute path to your model directory (e.g., `C:\AI\models\phi3-vision-dml`). Do not append a file name to this path.
-  * **Execution Provider (EP):**
+Navigate to the **Config** menu. Under **Provider Settings**, select **Local ONNX**.
+
+Configure the settings:
+ - Click "Detect Capabilities" to load the available settings such as Execution Provider for you system.
+ -  **Model Folder Path:** Enter the absolute path to your model directory (e.g., `C:\AI\models\phi3-vision-dml`). Do not append a file name to this path.
+ -  **Execution Provider (EP):**
     * `DML` (DirectML): Recommended for Windows users. It runs on most hardware (AMD, Intel, NVIDIA).
     * `CUDA`: If this is available, select this if you have an NVIDIA GPU and the CUDA Toolkit installed.
     *   `CPU`: A compatible fallback, but slow for processing vision/screenshots.
 
-5. Click **Save to browser**.
+4. Click **Save to browser**.
 
