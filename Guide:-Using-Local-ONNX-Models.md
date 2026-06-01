@@ -23,6 +23,8 @@ Example Vision Model Families:
   * **Gemma-3 Vision** (e.g., `gemma-3-4b-it`)
   * **Qwen-2.5-VL** (e.g., `Qwen2.5-VL-7B-Instruct`)
 
+IMPORTANT: Not all models may have an Onnx version available.
+
 ### Finding Pre-Converted Models on Hugging Face
 
 Many popular models are pre-converted and optimized specifically for ONNX Runtime GenAI.
