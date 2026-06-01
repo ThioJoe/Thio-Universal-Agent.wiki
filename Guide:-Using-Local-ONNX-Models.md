@@ -4,7 +4,7 @@ Thio's Universal Agent supports running fully local AI models, including **ONNX 
 
 Onnx models are structured slightly differently than what you might be used to (like a single `.gguf` file), so this guide will show you how to find and use them.
 
-### Key Point: ONNX GenAI Models Come in a Folder, Not a File
+### 📝 Key Point: ONNX GenAI Models Come in a Folder, Not a File
 
   * You might have seen that other local LLM tools (like Ollama or llama.cpp) typically use models packaged as a single file.
   * However, **ONNX Runtime GenAI models are distributed as a complete folder of several files.** Therefore in the config, you'll enter a **directory path**, not a specific file.
