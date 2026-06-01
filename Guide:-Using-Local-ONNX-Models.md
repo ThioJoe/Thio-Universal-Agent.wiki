@@ -41,7 +41,7 @@ Many popular models are pre-converted and optimized specifically for ONNX Runtim
 Create a bookmark with the following code string instead of a URL. When you click it, it will be as if you clicked each of the file download buttons.
 
 ```js
-javascript:(function(){const links=document.querySelectorAll('a[href*="?download=true"]%27);if(links.length===0){alert(%27No downloadable files found. Make sure you are on the "Files and versions" tab and scrolled down.%27);return;}if(confirm(%27Will download %27+links.length+%27 files. Proceed?%27)){links.forEach(link=>link.click());}})();
+javascript:(function(){const links=document.querySelectorAll('a[href*="?download=true"]');if(links.length===0){alert('No downloadable files found. Make sure you are on the "Files and versions" tab and scrolled down.');return;}if(confirm('Will download '+links.length+' files. Proceed?')){links.forEach(link=>link.click());}})();
 ```
 
 -----------
